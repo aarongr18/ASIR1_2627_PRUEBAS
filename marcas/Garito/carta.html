@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Carta — Bar Verdeo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #2b302d; background-color: #ffffff; }
+        .navbar-brand { font-weight: 700; letter-spacing: 0.5px; color: #1e4637 !important; }
+        .nav-link { color: #3d4a44; font-weight: 500; }
+        .nav-link:hover, .nav-link.active { color: #1e4637 !important; }
+        .bg-verdeo-soft { background-color: #f3f7f5; }
+        .text-verdeo { color: #1e4637; }
+        .border-verdeo { border-color: #d6e3dc !important; }
+        .btn-verdeo { background-color: #1e4637; color: #ffffff; border: none; }
+        .btn-verdeo:hover { background-color: #163529; color: #ffffff; }
+        .btn-outline-verdeo { border: 1px solid #1e4637; color: #1e4637; background-color: transparent; }
+        .btn-outline-verdeo:hover { background-color: #1e4637; color: #ffffff; }
+        .price-badge { background-color: #e8f0ec; color: #1e4637; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 0.9rem; white-space: nowrap; }
+        footer { background-color: #1e4637; color: #e8f0ec; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-verdeo sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="index.html">Verdeo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link active fw-bold border-bottom border-2 border-success" href="carta.html">La Carta</a></li>
+                    <li class="nav-item"><a class="nav-link " href="establecimiento.html">Establecimiento</a></li>
+                    <li class="nav-item"><a class="nav-link " href="historia.html">Nuestra Historia</a></li>
+                    <li class="nav-item"><a class="nav-link " href="navidad.html">Navidad</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="bg-verdeo-soft py-5 border-bottom border-verdeo text-center">
+        <div class="container">
+            <span class="badge bg-white text-verdeo border border-verdeo px-3 py-2 mb-2">Cocina de Mercado</span>
+            <h1 class="display-5 fw-bold text-verdeo">Nuestra Carta</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 600px;">Recetas tradicionales elaboradas con producto fresco de temporada, acompañadas de nuestra selección de vinos y coctelería.</p>
+        </div>
+    </header>
+    <main class="container my-5">
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 border border-verdeo rounded-3 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Tapas para compartir">
+                    <div class="card-body bg-verdeo-soft">
+                        <h5 class="fw-bold text-verdeo mb-1">Tapas de Autor</h5>
+                        <p class="small text-muted mb-0">Raciones pensadas para poner al centro y disfrutar en compañía.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border border-verdeo rounded-3 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1471421298428-1513ab720a8e?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Bodega y Grifo">
+                    <div class="card-body bg-verdeo-soft">
+                        <h5 class="fw-bold text-verdeo mb-1">Bodega Seleccionada</h5>
+                        <p class="small text-muted mb-0">Denominaciones de origen nacionales, vermut de grifo y caña bien tirada.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border border-verdeo rounded-3 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1527281400683-1aae777175f8?w=600&q=80" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Coctelería clásica">
+                    <div class="card-body bg-verdeo-soft">
+                        <h5 class="fw-bold text-verdeo mb-1">Coctelería Clásica</h5>
+                        <p class="small text-muted mb-0">Combinados preparados al momento con destilados premium y botánicos frescos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="p-4 border border-verdeo rounded-3 bg-white h-100">
+                    <h3 class="fw-bold text-verdeo border-bottom border-verdeo pb-3 mb-4">Para Compartir</h3>
+                    <div class="d-flex justify-content-between align-items-start mb-3 pb-3 border-bottom">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Bravas Verdeo</h6>
+                            <small class="text-muted">Patata agria confitada con salsa brava ahumada y alioli suave.</small>
+                        </div>
+                        <span class="price-badge">4,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-start mb-3 pb-3 border-bottom">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Croquetas de Jamón Ibérico</h6>
+                            <small class="text-muted">Bechamel cremosa de leche fresca y jamón de bellota (6 uds.).</small>
+                        </div>
+                        <span class="price-badge">6,00 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-start mb-3 pb-3 border-bottom">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Ensaladilla de la Casa</h6>
+                            <small class="text-muted">Con ventresca de bonito, encurtidos caseros y regañás artesanas.</small>
+                        </div>
+                        <span class="price-badge">5,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Torrezno de Soria Crujiente</h6>
+                            <small class="text-muted">Acompañado de patatas revolconas y pimentón de la Vera.</small>
+                        </div>
+                        <span class="price-badge">7,50 €</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="p-4 border border-verdeo rounded-3 bg-white h-100">
+                    <h3 class="fw-bold text-verdeo border-bottom border-verdeo pb-3 mb-4">Tostas y Principales</h3>
+                    <div class="d-flex justify-content-between align-items-start mb-3 pb-3 border-bottom">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Tosta de Sardina Ahumada</h6>
+                            <small class="text-muted">Sobre pan de masa madre, tomate rallado y aceite de oliva virgen extra.</small>
+                        </div>
+                        <span class="price-badge">6,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-start mb-3 pb-3 border-bottom">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Carrillera Ibérica al Vino Tinto</h6>
+                            <small class="text-muted">Guisada a baja temperatura con parmentier cremosa de patata.</small>
+                        </div>
+                        <span class="price-badge">12,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-start mb-3 pb-3 border-bottom">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Taco de Bacalao Confitado</h6>
+                            <small class="text-muted">Sobre pisto manchego tradicional y emulsión suave de ajo.</small>
+                        </div>
+                        <span class="price-badge">13,00 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="pe-3">
+                            <h6 class="fw-bold mb-1">Tarta de Queso Fluida</h6>
+                            <small class="text-muted">Horneada a diario con mezcla de quesos suaves y base de galleta.</small>
+                        </div>
+                        <span class="price-badge">5,50 €</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="p-4 border border-verdeo rounded-3 bg-verdeo-soft h-100">
+                    <h3 class="fw-bold text-verdeo border-bottom border-verdeo pb-3 mb-4">Bodega y Grifo</h3>
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-verdeo">
+                        <span class="fw-medium">Caña bien tirada</span>
+                        <span class="price-badge bg-white">2,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-verdeo">
+                        <span class="fw-medium">Vermut de grifo (con aceituna y naranja)</span>
+                        <span class="price-badge bg-white">3,00 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-verdeo">
+                        <span class="fw-medium">Copa de Vino Rioja Crianza</span>
+                        <span class="price-badge bg-white">3,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-medium">Copa de Vino Blanco Verdejo</span>
+                        <span class="price-badge bg-white">3,50 €</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="p-4 border border-verdeo rounded-3 bg-verdeo-soft h-100">
+                    <h3 class="fw-bold text-verdeo border-bottom border-verdeo pb-3 mb-4">Coctelería</h3>
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-verdeo">
+                        <span class="fw-medium">Mojito Clásico</span>
+                        <span class="price-badge bg-white">7,00 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-verdeo">
+                        <span class="fw-medium">Gin-Tonic Botánico</span>
+                        <span class="price-badge bg-white">8,50 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-verdeo">
+                        <span class="fw-medium">Negroni de la Casa</span>
+                        <span class="price-badge bg-white">8,00 €</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-medium">Moscow Mule</span>
+                        <span class="price-badge bg-white">8,00 €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold fs-5">Verdeo</p>
+            <small class="opacity-75">Calle Mayor, 15 · Todos los derechos reservados · 2026</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

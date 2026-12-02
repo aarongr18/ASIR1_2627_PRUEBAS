@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Establecimiento — Bar Verdeo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #2b302d; background-color: #ffffff; }
+        .navbar-brand { font-weight: 700; letter-spacing: 0.5px; color: #1e4637 !important; }
+        .nav-link { color: #3d4a44; font-weight: 500; }
+        .nav-link:hover, .nav-link.active { color: #1e4637 !important; }
+        .bg-verdeo-soft { background-color: #f3f7f5; }
+        .text-verdeo { color: #1e4637; }
+        .border-verdeo { border-color: #d6e3dc !important; }
+        .btn-verdeo { background-color: #1e4637; color: #ffffff; border: none; }
+        .btn-verdeo:hover { background-color: #163529; color: #ffffff; }
+        .btn-outline-verdeo { border: 1px solid #1e4637; color: #1e4637; background-color: transparent; }
+        .btn-outline-verdeo:hover { background-color: #1e4637; color: #ffffff; }
+        .price-badge { background-color: #e8f0ec; color: #1e4637; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 0.9rem; white-space: nowrap; }
+        footer { background-color: #1e4637; color: #e8f0ec; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-verdeo sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="index.html">Verdeo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link " href="carta.html">La Carta</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold border-bottom border-2 border-success" href="establecimiento.html">Establecimiento</a></li>
+                    <li class="nav-item"><a class="nav-link " href="historia.html">Nuestra Historia</a></li>
+                    <li class="nav-item"><a class="nav-link " href="navidad.html">Navidad</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="bg-verdeo-soft py-5 border-bottom border-verdeo text-center">
+        <div class="container">
+            <span class="badge bg-white text-verdeo border border-verdeo px-3 py-2 mb-2">Calle Mayor, 15</span>
+            <h1 class="display-5 fw-bold text-verdeo">Nuestro Establecimiento</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 620px;">Tres ambientes diseñados para disfrutar sin prisas, desde el aperitivo en barra hasta una copa tranquila en nuestra terraza.</p>
+        </div>
+    </header>
+    <main class="container my-5">
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 border border-verdeo rounded-3 overflow-hidden">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/9d/4f/4b/verdeo-bar.jpg?w=1100&h=1100&s=1" class="card-img-top" style="height: 240px; object-fit: cover;" alt="La Barra de Verdeo">
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold text-verdeo">La Barra</h4>
+                        <p class="text-muted mb-0">El corazón de Verdeo. Un espacio dinámico para tomar una caña bien tirada, un vermut de grifo y nuestras tapas recién hechas.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border border-verdeo rounded-3 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 240px; object-fit: cover;" alt="El Salón Interior">
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold text-verdeo">El Salón</h4>
+                        <p class="text-muted mb-0">Luz cálida, materiales naturales y mesas amplias pensadas para comidas y cenas relajadas en buena compañía.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border border-verdeo rounded-3 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 240px; object-fit: cover;" alt="La Terraza">
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold text-verdeo">La Terraza</h4>
+                        <p class="text-muted mb-0">Abierta durante todo el año. El rincón ideal para alargar la sobremesa con nuestra carta de coctelería clásica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-verdeo-soft border border-verdeo rounded-3 p-4 p-md-5">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6 border-end-md border-verdeo">
+                    <h3 class="fw-bold text-verdeo mb-3">Horario de Apertura</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li class="d-flex justify-content-between py-2 border-bottom border-verdeo">
+                            <span class="fw-semibold">Lunes a Jueves</span>
+                            <span class="text-muted">12:00 - 00:00</span>
+                        </li>
+                        <li class="d-flex justify-content-between py-2 border-bottom border-verdeo">
+                            <span class="fw-semibold">Viernes y Sábado</span>
+                            <span class="text-muted">12:00 - 02:30</span>
+                        </li>
+                        <li class="d-flex justify-content-between pt-2">
+                            <span class="fw-semibold">Domingo</span>
+                            <span class="text-muted">12:00 - 18:00</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6 ps-md-4">
+                    <h3 class="fw-bold text-verdeo mb-3">Ubicación y Reservas</h3>
+                    <p class="mb-2"><strong>Dirección:</strong> Calle Mayor, 15</p>
+                    <p class="mb-2"><strong>Teléfono:</strong> 600 123 456</p>
+                    <p class="mb-4"><strong>Correo:</strong> info@barverdeo.com</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="tel:600123456" class="btn btn-verdeo px-4">Llamar ahora</a>
+                        <a href="mailto:info@barverdeo.com" class="btn btn-outline-verdeo px-4">Escribir correo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold fs-5">Verdeo</p>
+            <small class="opacity-75">Calle Mayor, 15 · Todos los derechos reservados · 2026</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

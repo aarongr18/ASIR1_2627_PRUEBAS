@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdeo — Bar & Tapas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #2b302d; background-color: #ffffff; }
+        .navbar-brand { font-weight: 700; letter-spacing: 0.5px; color: #1e4637 !important; }
+        .nav-link { color: #3d4a44; font-weight: 500; }
+        .nav-link:hover, .nav-link.active { color: #1e4637 !important; }
+        .bg-verdeo-soft { background-color: #f3f7f5; }
+        .text-verdeo { color: #1e4637; }
+        .border-verdeo { border-color: #d6e3dc !important; }
+        .btn-verdeo { background-color: #1e4637; color: #ffffff; border: none; }
+        .btn-verdeo:hover { background-color: #163529; color: #ffffff; }
+        .btn-outline-verdeo { border: 1px solid #1e4637; color: #1e4637; background-color: transparent; }
+        .btn-outline-verdeo:hover { background-color: #1e4637; color: #ffffff; }
+        .price-badge { background-color: #e8f0ec; color: #1e4637; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 0.9rem; white-space: nowrap; }
+        footer { background-color: #1e4637; color: #e8f0ec; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-verdeo sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="index.html">Verdeo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link " href="carta.html">La Carta</a></li>
+                    <li class="nav-item"><a class="nav-link " href="establecimiento.html">Establecimiento</a></li>
+                    <li class="nav-item"><a class="nav-link " href="historia.html">Nuestra Historia</a></li>
+                    <li class="nav-item"><a class="nav-link " href="navidad.html">Navidad</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="container my-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/9d/4f/4b/verdeo-bar.jpg?w=1100&h=1100&s=1" class="img-fluid rounded-4 shadow-sm w-100" style="max-height: 440px; object-fit: cover;" alt="Bar Verdeo">
+            </div>
+            <div class="col-lg-6">
+                <span class="text-uppercase small fw-bold text-verdeo tracking-wide">Terraza · Tapas de autor · Coctelería</span>
+                <h1 class="display-4 fw-bold text-verdeo mt-2 mb-3">Bar Verdeo</h1>
+                <p class="lead text-muted mb-4">Un espacio pensado para disfrutar sin prisas. Cocina de mercado, vinos seleccionados y coctelería clásica en un ambiente cálido y acogedor.</p>
+                <div class="d-flex gap-3">
+                    <a href="carta.html" class="btn btn-verdeo px-4 py-2">Ver La Carta</a>
+                    <a href="establecimiento.html" class="btn btn-outline-verdeo px-4 py-2">Conoce el Local</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-verdeo-soft py-5 border-top border-bottom border-verdeo">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-verdeo">Nuestra Carta</h2>
+                <p class="text-muted">Una selección de nuestros imprescindibles</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border border-verdeo rounded-3 overflow-hidden bg-white">
+                        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 210px; object-fit: cover;" alt="Tapas">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-verdeo mb-3">Para Compartir</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex justify-content-between py-2 border-bottom"><span>Bravas Verdeo</span><span class="fw-semibold text-verdeo">4,50 €</span></li>
+                                <li class="d-flex justify-content-between py-2 border-bottom"><span>Croquetas de Jamón</span><span class="fw-semibold text-verdeo">6,00 €</span></li>
+                                <li class="d-flex justify-content-between pt-2"><span>Ensaladilla de la Casa</span><span class="fw-semibold text-verdeo">5,50 €</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border border-verdeo rounded-3 overflow-hidden bg-white">
+                        <img src="https://images.unsplash.com/photo-1471421298428-1513ab720a8e?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 210px; object-fit: cover;" alt="Cervezas y vinos">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-verdeo mb-3">Bodega y Grifo</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex justify-content-between py-2 border-bottom"><span>Caña bien tirada</span><span class="fw-semibold text-verdeo">2,50 €</span></li>
+                                <li class="d-flex justify-content-between py-2 border-bottom"><span>Vermut de grifo</span><span class="fw-semibold text-verdeo">3,00 €</span></li>
+                                <li class="d-flex justify-content-between pt-2"><span>Copa de Vino Rioja</span><span class="fw-semibold text-verdeo">3,50 €</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border border-verdeo rounded-3 overflow-hidden bg-white">
+                        <img src="https://images.unsplash.com/photo-1527281400683-1aae777175f8?w=600&q=80" class="card-img-top" style="height: 210px; object-fit: cover;" alt="Cócteles">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-verdeo mb-3">Coctelería</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex justify-content-between py-2 border-bottom"><span>Mojito Clásico</span><span class="fw-semibold text-verdeo">7,00 €</span></li>
+                                <li class="d-flex justify-content-between py-2 border-bottom"><span>Gin-Tonic Botánico</span><span class="fw-semibold text-verdeo">8,50 €</span></li>
+                                <li class="d-flex justify-content-between pt-2"><span>Negroni de la Casa</span><span class="fw-semibold text-verdeo">8,00 €</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="p-4 border border-verdeo rounded-3 h-100 bg-white">
+                    <h4 class="fw-bold text-verdeo mb-3">Horario</h4>
+                    <p class="mb-2 text-muted">Lunes a Jueves: 12:00 - 00:00</p>
+                    <p class="mb-2 text-muted">Viernes y Sábado: 12:00 - 02:30</p>
+                    <p class="mb-0 text-muted">Domingo: 12:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="p-4 border border-verdeo rounded-3 h-100 bg-white">
+                    <h4 class="fw-bold text-verdeo mb-3">Reservas y Contacto</h4>
+                    <p class="mb-2"><strong>Dirección:</strong> Calle Mayor, 15</p>
+                    <p class="mb-2"><strong>Teléfono:</strong> 600 123 456</p>
+                    <p class="mb-0"><strong>Correo:</strong> info@barverdeo.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold fs-5">Verdeo</p>
+            <small class="opacity-75">Calle Mayor, 15 · Todos los derechos reservados · 2026</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

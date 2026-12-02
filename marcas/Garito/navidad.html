@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navidad — Bar Verdeo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #2b302d; background-color: #ffffff; }
+        .navbar-brand { font-weight: 700; letter-spacing: 0.5px; color: #1e4637 !important; }
+        .nav-link { color: #3d4a44; font-weight: 500; }
+        .nav-link:hover { color: #1e4637 !important; }
+        .text-verdeo { color: #1e4637; }
+        .text-xmas-red { color: #8c2323; }
+        .bg-xmas-header { background: linear-gradient(135deg, #1b4332 0%, #24523e 65%, #7a1f1f 100%); color: #ffffff; }
+        .bg-xmas-cream { background-color: #fbf8f3; }
+        .border-xmas-gold { border-color: #d4af37 !important; }
+        .border-xmas-red { border-color: #8c2323 !important; }
+        .badge-xmas { background-color: #8c2323; color: #ffffff; }
+        .badge-gold { background-color: #f6eedc; color: #8a641b; border: 1px solid #d4af37; }
+        .btn-xmas-red { background-color: #8c2323; color: #ffffff; border: none; }
+        .btn-xmas-red:hover { background-color: #6e1919; color: #ffffff; }
+        .btn-verdeo { background-color: #1e4637; color: #ffffff; border: none; }
+        .btn-verdeo:hover { background-color: #163529; color: #ffffff; }
+        footer { background-color: #1e4637; color: #e8f0ec; }
+    </style>
+</head>
+<body> 
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-verdeo sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="index.html">Verdeo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link " href="carta.html">La Carta</a></li>
+                    <li class="nav-item"><a class="nav-link " href="establecimiento.html">Establecimiento</a></li>
+                    <li class="nav-item"><a class="nav-link " href="historia.html">Nuestra Historia</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold border-bottom border-2 border-danger text-danger" href="navidad.html">Navidad</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="bg-xmas-header py-5 border-bottom border-4 border-xmas-gold text-center">
+        <div class="container py-2">
+            <span class="badge badge-gold px-3 py-2 mb-3 text-uppercase fw-semibold">Especial Fiestas 2026</span>
+            <h1 class="display-5 fw-bold mb-3">Navidad en Bar Verdeo</h1>
+            <p class="lead opacity-90 mx-auto" style="max-width: 640px;">Celebra tus comidas y cenas de empresa, familia o amigos con nuestros menús navideños diseñados para compartir.</p>
+        </div>
+    </header>
+    <main class="container my-5">
+        <div class="row align-items-center bg-xmas-cream border border-xmas-gold rounded-3 p-4 mb-5 g-4">
+            <div class="col-md-5">
+                <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-3 border border-xmas-gold w-100" style="height: 220px; object-fit: cover;" alt="Celebración Navidad Verdeo">
+            </div>
+            <div class="col-md-7">
+                <span class="badge badge-xmas mb-2">Reservas Abiertas</span>
+                <h3 class="fw-bold text-verdeo">Brinda con nosotros estas fiestas</h3>
+                <p class="text-muted mb-2">Hemos preparado dos propuestas cerradas con productos de temporada, bodega incluida y copa de cava para brindar.</p>
+                <p class="small text-xmas-red fw-semibold mb-0">* Disponibles del 1 de diciembre al 6 de enero para grupos a partir de 6 personas. Adaptamos opciones vegetarianas y alergias bajo aviso previo.</p>
+            </div>
+        </div>
+        <div class="row g-4 mb-5">
+            <div class="col-lg-6">
+                <div class="card h-100 border-2 border-success rounded-3 overflow-hidden">
+                    <div class="card-header bg-white border-bottom py-4 text-center">
+                        <span class="badge bg-success-subtle text-verdeo border border-success mb-2">Opción Clásica</span>
+                        <h3 class="fw-bold text-verdeo mb-1">Menú Tradición</h3>
+                        <span class="fs-4 fw-bold text-xmas-red">38,00 € <small class="fs-6 fw-normal text-muted">/ persona</small></span>
+                    </div>
+                    <div class="card-body p-4 bg-white">
+                        <h6 class="fw-bold text-uppercase small text-xmas-red mb-2">Entrantes al centro (cada 4 pers.)</h6>
+                        <ul class="mb-4 text-muted">
+                            <li class="mb-1">Tabla de Jamón Ibérico de Bellota y Queso Curado</li>
+                            <li class="mb-1">Croquetas cremosas de boletus y trufa negra</li>
+                            <li>Ensaladilla de la casa con ventresca de bonito</li>
+                        </ul>
+                        <h6 class="fw-bold text-uppercase small text-xmas-red mb-2">Plato Principal (a elegir)</h6>
+                        <ul class="mb-4 text-muted">
+                            <li class="mb-1">Carrillera ibérica glaseada al vino tinto con parmentier</li>
+                            <li>Lomo de bacalao confitado sobre pisto tradicional</li>
+                        </ul>
+                        <h6 class="fw-bold text-uppercase small text-xmas-red mb-2">Postre y Bodega</h6>
+                        <p class="small text-muted mb-0">Tarta de queso fluida casera, surtido de dulces navideños, copa de cava y bebida incluida durante la comida (Vino Rioja, Verdejo, cerveza o refrescos).</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 border-2 border-xmas-red rounded-3 overflow-hidden">
+                    <div class="card-header bg-xmas-cream border-bottom border-xmas-gold py-4 text-center">
+                        <span class="badge badge-xmas mb-2">Recomendado</span>
+                        <h3 class="fw-bold text-verdeo mb-1">Menú Verdeo Especial</h3>
+                        <span class="fs-4 fw-bold text-xmas-red">48,00 € <small class="fs-6 fw-normal text-muted">/ persona</small></span>
+                    </div>
+                    <div class="card-body p-4 bg-white">
+                        <h6 class="fw-bold text-uppercase small text-xmas-red mb-2">Entrantes al centro (cada 4 pers.)</h6>
+                        <ul class="mb-4 text-muted">
+                            <li class="mb-1">Surtido de ibéricos de bellota y cecina de León</li>
+                            <li class="mb-1">Zamburiñas a la plancha con emulsión cítrica</li>
+                            <li>Alcachofas confitadas con lascas de jamón crujiente</li>
+                        </ul>
+                        <h6 class="fw-bold text-uppercase small text-xmas-red mb-2">Plato Principal (a elegir)</h6>
+                        <ul class="mb-4 text-muted">
+                            <li class="mb-1">Solomillo de ternera a la brasa con patatas panadera</li>
+                            <li>Lubina salvaje al horno con bilbaína suave</li>
+                        </ul>
+                        <h6 class="fw-bold text-uppercase small text-xmas-red mb-2">Postre y Bodega</h6>
+                        <p class="small text-muted mb-0">Torrija caramelizada con helado de vainilla, surtido navideño, copa de cava y bodega seleccionada incluida durante el servicio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-xmas-cream border border-xmas-red rounded-3 p-4 p-md-5 text-center">
+            <h4 class="fw-bold text-verdeo mb-2">Reserva tu mesa de Navidad</h4>
+            <p class="text-muted mb-4">Contáctanos para consultar disponibilidad de fechas en salón o terraza.</p>
+            <div class="d-flex justify-content-center flex-wrap gap-3">
+                <a href="tel:600123456" class="btn btn-xmas-red px-4 py-2">Llamar al 600 123 456</a>
+                <a href="mailto:info@barverdeo.com?subject=Reserva%20Navidad%20Bar%20Verdeo" class="btn btn-verdeo px-4 py-2">Solicitar por Correo</a>
+            </div>
+        </div>
+    </main>
+    <footer class="py-4 text-center mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold fs-5">Verdeo</p>
+            <small class="opacity-75">Calle Mayor, 15 · Todos los derechos reservados · 2026</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
